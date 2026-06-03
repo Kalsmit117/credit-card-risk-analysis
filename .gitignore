@@ -1,0 +1,11 @@
+data/credit_card_default.csv
+data/credit_card_default.xls
+data/default+of+credit+card+clients.zip
+.DS_Store
+**/.DS_Store
+**/__pycache__/
+**/*.pyc
+.vscode/
+.virtual_documents/
+anaconda_projects/
+**/.ipynb_checkpoints/
